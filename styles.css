@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 20px;
+}
+ 
+h1 {
+    color: #4CAF50;
+}
+ 
+.logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+ 
+form {
+    display: inline-block;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 400px;
+}
+ 
+input[type="text"] {
+    width: 70%;
+    padding: 8px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+ 
+input[type="submit"] {
+    padding: 8px 14px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+ 
+#list-container {
+    margin-top: 16px;
+    text-align: left;
+}
+ 
+.task-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+ 
+.task-container label {
+    flex: 1;
+}
+ 
+.delete-btn {
+    width: 20px;
+    cursor: pointer;
+}
